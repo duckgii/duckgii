@@ -28,7 +28,7 @@
 
 | 프로젝트 | 무엇을 바꿨나 | 결과 |
 |:--|:--|:--|
-| **TEA 자동화 도구**<br/><sub>2025 하반기 · 연구실 · 1인</sub><br/>[demo](https://tea-calculator.up.railway.app) | Aspen Plus 리포트(.rep)를 읽어 장치별 CAPEX·OPEX와 생산단가를 계산합니다. 사용자 피드백에 따라 입력을 터미널에서 엑셀로, 다시 설치 없는 웹(v2)으로 바꿨습니다.<br/><sub>`Python` `Java` `TypeScript` `Railway`</sub> | 평가 시간 몇 시간 ➜ **10분 이내**<br/>석사 연구원 논문으로 이어짐 |
+| **[TEA 자동화 도구](https://github.com/AutoTEAProject/V2)**<br/><sub>2025 하반기 · 연구실 · 1인</sub><br/>[demo](https://tea-calculator.up.railway.app) | Aspen Plus 리포트(.rep)를 읽어 장치별 CAPEX·OPEX와 생산단가를 계산합니다. 사용자 피드백에 따라 입력을 터미널에서 엑셀로, 다시 설치 없는 웹(v2)으로 바꿨습니다.<br/><sub>`Python` `Spring Boot` `FastAPI` `React` `PostgreSQL` `Railway`</sub> | 평가 시간 몇 시간 ➜ **10분 이내**<br/>석사 연구원 논문으로 이어짐 |
 | **[14 CFR Agentic RAG](https://github.com/duckgii/rag_starter)**<br/><sub>2026 여름 · 시애틀 창업 연수</sub> | 미국 항공우주 법률(14 CFR) 질문에 답하고 읽은 조항만 인용하는 챗봇입니다. 저장 단위를 청크, 섹션, Adaptive RAG, 질문 분해 순으로 바꾸며 검색 정확도와 토큰을 함께 맞췄습니다.<br/><sub>`Claude API` `Flask` `React` `SSE`</sub> | 검색 구조를 네 번 바꿔 답변당 토큰 약 8,000 ➜ **약 1,800 (77.5%↓)** |
 | **[Studia](https://github.com/duckgii/study-assistant)**<br/><sub>2026 여름 · 시애틀 창업 연수 · 단독 개발</sub> | 강의 자료(PDF, PPTX)를 올리면 AI가 개념 단위로 나눠 예습 요약, 페이지별 설명, 퀴즈, 복습 테스트를 만듭니다.<br/><sub>`Next.js` `Gemini API` `Prisma` `Docker`</sub> | 현지 대학생 **20명 이상 인터뷰**, 초기 사용자 25명 |
 | **[창뽀 chang-bbo](https://github.com/duckgii/chang-bbo)**<br/><sub>2026.11 ~ · 1인</sub> | 한두 문장짜리 창업 아이디어를 Claude가 질문으로 다듬어 등록 양식 초안을 채웁니다. 비밀유지 동의, 열람 기록, SHA-256 해시 체인, RLS로 아이디어를 보호합니다.<br/><sub>`Next.js 15` `Supabase` `Claude API` `Docker Compose`</sub> | 양식 정의 하나(Zod)를 AI 구조화 출력, 폼 검증, 서버 검증이 함께 사용 |
